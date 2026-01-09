@@ -1,0 +1,279 @@
+{
+  "supportRequests": [
+    {
+      "id": "SR-2024-001",
+      "title": "Unable to export reports in PDF format",
+      "customer": "Acme Corporation",
+      "status": "In Progress",
+      "priority": "High",
+      "createdAt": "2024-01-15T09:23:00Z",
+      "updatedAt": "2024-01-15T14:30:00Z",
+      "lastCommentAt": "2024-01-15T14:30:00Z",
+      "tags": ["export", "pdf", "reports"]
+    },
+    {
+      "id": "SR-2024-002",
+      "title": "Dashboard not loading after login",
+      "customer": "TechStart Inc",
+      "status": "Done",
+      "priority": "High",
+      "createdAt": "2024-01-14T08:15:00Z",
+      "updatedAt": "2024-01-15T10:45:00Z",
+      "lastCommentAt": "2024-01-15T10:45:00Z",
+      "tags": ["dashboard", "login", "bug"]
+    },
+    {
+      "id": "SR-2024-003",
+      "title": "Request for API rate limit increase",
+      "customer": "DataSync Solutions",
+      "status": "Waiting on Customer",
+      "priority": "Medium",
+      "createdAt": "2024-01-13T11:00:00Z",
+      "updatedAt": "2024-01-14T16:20:00Z",
+      "lastCommentAt": "2024-01-14T16:20:00Z",
+      "tags": ["api", "rate-limit", "feature-request"]
+    },
+    {
+      "id": "SR-2024-004",
+      "title": "How to integrate with Salesforce?",
+      "customer": "Enterprise Solutions Ltd",
+      "status": "New",
+      "priority": "Low",
+      "createdAt": "2024-01-15T15:30:00Z",
+      "updatedAt": "2024-01-15T15:30:00Z",
+      "lastCommentAt": null,
+      "tags": ["integration", "salesforce", "how-to"]
+    },
+    {
+      "id": "SR-2024-005",
+      "title": "Billing discrepancy for December invoice",
+      "customer": "Global Media Group",
+      "status": "In Progress",
+      "priority": "High",
+      "createdAt": "2024-01-12T10:45:00Z",
+      "updatedAt": "2024-01-15T09:15:00Z",
+      "lastCommentAt": "2024-01-15T09:15:00Z",
+      "tags": ["billing", "invoice", "urgent"]
+    },
+    {
+      "id": "SR-2024-006",
+      "title": "Feature request: Dark mode support",
+      "customer": "Creative Studios",
+      "status": "New",
+      "priority": "Low",
+      "createdAt": "2024-01-15T13:20:00Z",
+      "updatedAt": "2024-01-15T13:20:00Z",
+      "lastCommentAt": null,
+      "tags": ["feature-request", "ui", "dark-mode"]
+    },
+    {
+      "id": "SR-2024-007",
+      "title": "Data synchronization failing intermittently",
+      "customer": "CloudSync Technologies",
+      "status": "In Progress",
+      "priority": "High",
+      "createdAt": "2024-01-11T14:30:00Z",
+      "updatedAt": "2024-01-15T11:00:00Z",
+      "lastCommentAt": "2024-01-15T11:00:00Z",
+      "tags": ["sync", "bug", "data"]
+    },
+    {
+      "id": "SR-2024-008",
+      "title": "Password reset email not received",
+      "customer": "Retail Connect",
+      "status": "Done",
+      "priority": "Medium",
+      "createdAt": "2024-01-14T16:00:00Z",
+      "updatedAt": "2024-01-14T17:30:00Z",
+      "lastCommentAt": "2024-01-14T17:30:00Z",
+      "tags": ["authentication", "email", "password"]
+    },
+    {
+      "id": "SR-2024-009",
+      "title": "Need training materials for new team members",
+      "customer": "Education First",
+      "status": "Waiting on Customer",
+      "priority": "Low",
+      "createdAt": "2024-01-10T09:00:00Z",
+      "updatedAt": "2024-01-13T14:00:00Z",
+      "lastCommentAt": "2024-01-13T14:00:00Z",
+      "tags": ["training", "documentation", "onboarding"]
+    },
+    {
+      "id": "SR-2024-010",
+      "title": "Mobile app crashes on iOS 17",
+      "customer": "Mobile First Inc",
+      "status": "In Progress",
+      "priority": "High",
+      "createdAt": "2024-01-15T08:00:00Z",
+      "updatedAt": "2024-01-15T12:45:00Z",
+      "lastCommentAt": "2024-01-15T12:45:00Z",
+      "tags": ["mobile", "ios", "crash", "bug"]
+    },
+    {
+      "id": "SR-2024-011",
+      "title": "SSO configuration assistance needed",
+      "customer": "FinTech Partners",
+      "status": "New",
+      "priority": "Medium",
+      "createdAt": "2024-01-15T14:15:00Z",
+      "updatedAt": "2024-01-15T14:15:00Z",
+      "lastCommentAt": null,
+      "tags": ["sso", "authentication", "configuration"]
+    },
+    {
+      "id": "SR-2024-012",
+      "title": "Slow performance on analytics page",
+      "customer": "Analytics Pro",
+      "status": "In Progress",
+      "priority": "Medium",
+      "createdAt": "2024-01-13T10:30:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z",
+      "lastCommentAt": "2024-01-15T10:00:00Z",
+      "tags": ["performance", "analytics", "optimization"]
+    },
+    {
+      "id": "SR-2024-013",
+      "title": "Request to delete account and data",
+      "customer": "Privacy Matters LLC",
+      "status": "Waiting on Customer",
+      "priority": "High",
+      "createdAt": "2024-01-14T11:00:00Z",
+      "updatedAt": "2024-01-14T15:30:00Z",
+      "lastCommentAt": "2024-01-14T15:30:00Z",
+      "tags": ["privacy", "gdpr", "account"]
+    },
+    {
+      "id": "SR-2024-014",
+      "title": "Webhook notifications not firing",
+      "customer": "Automation Hub",
+      "status": "Done",
+      "priority": "Medium",
+      "createdAt": "2024-01-12T13:00:00Z",
+      "updatedAt": "2024-01-13T16:00:00Z",
+      "lastCommentAt": "2024-01-13T16:00:00Z",
+      "tags": ["webhook", "integration", "bug"]
+    },
+    {
+      "id": "SR-2024-015",
+      "title": "Question about enterprise pricing",
+      "customer": "MegaCorp Industries",
+      "status": "New",
+      "priority": "Low",
+      "createdAt": "2024-01-15T16:00:00Z",
+      "updatedAt": "2024-01-15T16:00:00Z",
+      "lastCommentAt": null,
+      "tags": ["pricing", "enterprise", "sales"]
+    },
+    {
+      "id": "SR-2024-016",
+      "title": "Cannot upload files larger than 10MB",
+      "customer": "Content Creators Co",
+      "status": "In Progress",
+      "priority": "Medium",
+      "createdAt": "2024-01-14T09:30:00Z",
+      "updatedAt": "2024-01-15T13:15:00Z",
+      "lastCommentAt": "2024-01-15T13:15:00Z",
+      "tags": ["upload", "file-size", "bug"]
+    },
+    {
+      "id": "SR-2024-017",
+      "title": "Incorrect timezone in scheduled reports",
+      "customer": "International Trading",
+      "status": "Done",
+      "priority": "Low",
+      "createdAt": "2024-01-11T12:00:00Z",
+      "updatedAt": "2024-01-12T14:00:00Z",
+      "lastCommentAt": "2024-01-12T14:00:00Z",
+      "tags": ["timezone", "reports", "bug"]
+    },
+    {
+      "id": "SR-2024-018",
+      "title": "Need API documentation for new endpoints",
+      "customer": "Developer Studio",
+      "status": "Waiting on Customer",
+      "priority": "Medium",
+      "createdAt": "2024-01-13T15:00:00Z",
+      "updatedAt": "2024-01-14T10:00:00Z",
+      "lastCommentAt": "2024-01-14T10:00:00Z",
+      "tags": ["api", "documentation", "feature-request"]
+    },
+    {
+      "id": "SR-2024-019",
+      "title": "Search functionality returning incorrect results",
+      "customer": "Search Solutions",
+      "status": "New",
+      "priority": "High",
+      "createdAt": "2024-01-15T15:45:00Z",
+      "updatedAt": "2024-01-15T15:45:00Z",
+      "lastCommentAt": null,
+      "tags": ["search", "bug", "accuracy"]
+    },
+    {
+      "id": "SR-2024-020",
+      "title": "Custom branding options inquiry",
+      "customer": "Brand Masters",
+      "status": "New",
+      "priority": "Low",
+      "createdAt": "2024-01-15T12:00:00Z",
+      "updatedAt": "2024-01-15T12:00:00Z",
+      "lastCommentAt": null,
+      "tags": ["branding", "customization", "feature-request"]
+    },
+    {
+      "id": "SR-2024-021",
+      "title": "Database connection timeout errors",
+      "customer": "Data Systems Inc",
+      "status": "In Progress",
+      "priority": "High",
+      "createdAt": "2024-01-15T07:30:00Z",
+      "updatedAt": "2024-01-15T14:00:00Z",
+      "lastCommentAt": "2024-01-15T14:00:00Z",
+      "tags": ["database", "timeout", "bug", "urgent"]
+    },
+    {
+      "id": "SR-2024-022",
+      "title": "Request for CSV export feature",
+      "customer": "Analytics Team",
+      "status": "New",
+      "priority": "Medium",
+      "createdAt": "2024-01-15T11:30:00Z",
+      "updatedAt": "2024-01-15T11:30:00Z",
+      "lastCommentAt": null,
+      "tags": ["export", "csv", "feature-request"]
+    },
+    {
+      "id": "SR-2024-023",
+      "title": "User permissions not saving correctly",
+      "customer": "Security First Corp",
+      "status": "Done",
+      "priority": "High",
+      "createdAt": "2024-01-13T08:00:00Z",
+      "updatedAt": "2024-01-14T12:00:00Z",
+      "lastCommentAt": "2024-01-14T12:00:00Z",
+      "tags": ["permissions", "security", "bug"]
+    },
+    {
+      "id": "SR-2024-024",
+      "title": "How to set up automated backups?",
+      "customer": "Reliable Systems",
+      "status": "Waiting on Customer",
+      "priority": "Low",
+      "createdAt": "2024-01-12T14:00:00Z",
+      "updatedAt": "2024-01-13T09:00:00Z",
+      "lastCommentAt": "2024-01-13T09:00:00Z",
+      "tags": ["backup", "automation", "how-to"]
+    },
+    {
+      "id": "SR-2024-025",
+      "title": "Notification emails going to spam",
+      "customer": "Communication Hub",
+      "status": "In Progress",
+      "priority": "Medium",
+      "createdAt": "2024-01-14T10:00:00Z",
+      "updatedAt": "2024-01-15T15:00:00Z",
+      "lastCommentAt": "2024-01-15T15:00:00Z",
+      "tags": ["email", "notifications", "deliverability"]
+    }
+  ]
+}
